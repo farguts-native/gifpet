@@ -1,0 +1,26 @@
+{
+  "name": "gifpet",
+  "version": "1.0.3-dev",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+     },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farguts-native/gifpet.git"
+  },
+  "keywords": [ "petpet", "pet gif", "pet the", "petting", "animation" ],
+  "author": "Original : van Gogh",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/farguts-native/gifpet/issues"
+  },
+  "homepage": "https://github.com/farguts-native/gifpet#readme",
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "gifencoder": "^2.0.1",
+    "lodash": "^4.17.21",
+    "path": "^0.12.7"
+  }
+}
